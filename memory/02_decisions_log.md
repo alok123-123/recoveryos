@@ -39,3 +39,7 @@ than pretending it's live.
 ## 2026-08-24 — Backend structured as Node.js + TS + Mongoose
 Decision: Use TypeScript and tsx for the backend with mongoose connecting to a local MongoDB instance.
 Reason: TypeScript provides strong typing necessary for rigid LLM agent tools. MongoDB allows a realistic persistent audit trail.
+
+## 2026-08-24 — LLM Provider: OpenAI SDK with Zod + Mock fallback
+Decision: Use the OpenAI SDK and structured outputs (Zod) for agent reasoning steps, but built a seamless mocked fallback if no API key is present.
+Reason: Structured outputs guarantee the policy engine gets well-formed action decisions. The mock fallback allows the pipeline tests and simulator to run immediately without breaking if the API key isn't provided right away.
