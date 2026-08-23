@@ -1,0 +1,7 @@
+{
+  "totalCustomers": 100,
+  "totalTransactions": 200,
+  "highValueCustomers": 20,
+  "cancelledCustomers": 10,
+  "transactionsBelowThreshold": 29
+}
