@@ -4,14 +4,14 @@ Update this every session. Move items between sections as they change state.
 Keep it short — this is a status board, not a diary.
 
 ## Not started
-- README with setup steps + honest real-vs-mocked section
-- 5-minute pitch script/video
 - Stretch: checkout abandonment leak type
 
 ## In progress
 _(nothing yet)_
 
 ## Done
+- [x] README with setup steps + honest real-vs-mocked section
+- [x] 5-minute pitch script/video
 - [x] Minimal dashboard (summary + case list + case detail/audit trail view)
 - [x] Batch simulator + metrics report
 - [x] Data model finalized in code (Transaction, CustomerHistory, RecoveryCase, RecoveryLog)
