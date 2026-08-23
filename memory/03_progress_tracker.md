@@ -4,7 +4,6 @@ Update this every session. Move items between sections as they change state.
 Keep it short — this is a status board, not a diary.
 
 ## Not started
-- Batch simulator + metrics report
 - Minimal dashboard (summary + case list + case detail/audit trail view)
 - README with setup steps + honest real-vs-mocked section
 - 5-minute pitch script/video
@@ -14,6 +13,7 @@ Keep it short — this is a status board, not a diary.
 _(nothing yet)_
 
 ## Done
+- [x] Batch simulator + metrics report
 - [x] Data model finalized in code (Transaction, CustomerHistory, RecoveryCase, RecoveryLog)
 - [x] Synthetic data generator (seeded, reproducible)
 - [x] `analyze_failure`
